@@ -1,0 +1,1361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esraa Kaf — Full-Stack Developer Portfolio</title>
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- AOS Animate On Scroll -->
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <nav class="navbar navbar-expand-lg fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#">E<span class="brand-dot">.</span>K</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav mx-auto nav-center-pill">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonials</a></li>
+                </ul>
+                <a href="#contact" class="btn btn-nav-contact">Contact <i class="fas fa-arrow-up-right-from-square ms-1"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===================== 1. COVER / HERO ===================== -->
+    <section id="home" class="hero-section d-flex align-items-center">
+        <div class="container position-relative z-2">
+            <div class="row align-items-center">
+                <div class="col-lg-7" data-aos="fade-right" data-aos-duration="1000">
+                    <p class="hero-greeting">Hello, I'm</p>
+                    <h1 class="hero-name">Esraa Kaf</h1>
+                    <h2 class="hero-title">
+                        <span class="typed-text" id="typedText"></span><span class="cursor">|</span>
+                    </h2>
+                    <p class="hero-description">
+                        Full-Stack Developer specializing in Angular and Node.js.
+                    </p>
+                    <div class="hero-buttons">
+                        <a href="#projects" class="btn btn-primary-custom me-3">View My Work</a>
+                        <a href="assets/Esraa-Kaf (2).pdf" download class="btn btn-outline-custom"><i class="fas fa-download me-2"></i>Download CV</a>
+                        <!-- <a href="#contact" class="btn btn-outline-custom">Get In Touch</a> -->
+                    </div>
+                    <div class="hero-socials mt-4">
+                        <a href="https://github.com/esraa-kaf" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/esraa-kaf-a88801249" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:esraakaf3@gmail.com"><i class="fas fa-envelope"></i></a>
+                        <a href="tel:01024033970"><i class="fas fa-phone"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-5 text-center" data-aos="fade-left" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="hero-image-wrapper">
+                        <div class="hero-blob"></div>
+                        <div class="hero-photo">
+                            <img src="assets/WhatsApp_Image_2026-02-15_at_7.44.01_PM__1_-removebg-preview.png" alt="Esraa Kaf">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a href="#about" class="scroll-down">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </a>
+    </section>
+
+    <!-- ===================== 2. ABOUT ===================== -->
+    <section id="about" class="section-padding bg-dark-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Get To Know Me</p>
+                <h2 class="section-title">About Me</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row align-items-center mt-5">
+                <div class="col-lg-5 mb-4 mb-lg-0" data-aos="fade-right" data-aos-duration="800">
+                    <div class="about-image-card">
+                        <div class="about-img-placeholder">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="2">0</span>+
+                                <span class="stat-label">Years Exp.</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="8">0</span>+
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number" data-count="3">0</span>+
+                                <span class="stat-label">Trainings</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <div class="about-content">
+                        <h3>A passionate <span class="highlight">Full-Stack Developer</span> specializing in <span class="highlight">Angular &amp; Node.js</span></h3>
+                        <p>
+                            I'm Esraa Kaf, a dedicated Full-Stack Developer with hands-on experience in designing,
+                            developing, and maintaining modern web applications. I specialize in building robust
+                            applications using the MEAN stack (MongoDB, Express.js, Angular, Node.js).
+                        </p>
+                        <p>
+                            My journey began at Zagazig University where I earned my BSc in Computer Science
+                            and Information. Since then, I've completed multiple intensive training programs and
+                            built diverse projects — from e-commerce platforms to healthcare booking systems and
+                            smart agriculture solutions.
+                        </p>
+                        
+                        <!-- <div class="about-info-grid">
+                            <div class="info-item"><strong>Name:</strong> Esraa Kaf</div>
+                            <div class="info-item"><strong>Email:</strong> esraakaf3@gmail.com</div>
+                            <div class="info-item"><strong>Location:</strong> Cairo, Egypt</div>
+                            <div class="info-item"><strong>Availability:</strong> <span class="available-badge">Available for work</span></div>
+                        </div> -->
+                        <!-- <a href="assets/Esraa-Kaf (2).pdf" download class="btn btn-primary-custom mt-3">
+                            <i class="fas fa-download me-2"></i>Download CV
+                        </a> -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 3. EDUCATION ===================== -->
+    <section id="education" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">My Academic Background</p>
+                <h2 class="section-title">Education &amp; Certificates</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <!-- Education Card -->
+                <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="800">
+                    <div class="edu-card">
+                        <div class="edu-card-header">
+                            <div class="edu-card-title"><i class="fas fa-graduation-cap me-2"></i>Education</div>
+                            <span class="edu-card-date">2020 — 2024</span>
+                        </div>
+                        <div class="edu-card-body">
+                            <h5 class="edu-degree">BSc of Computer Science and Information</h5>
+                            <p class="edu-place"><i class="fas fa-university me-2"></i>Faculty of Computer &amp; Information — Zagazig University</p>
+                            <div class="edu-details">
+                                <p class="edu-detail"><strong>Specialization:</strong> Information System (IS)</p>
+                                <p class="edu-detail"><strong>Graduation Project:</strong> Smart Farm backend systems built using modern web technologies</p>
+                                <p class="edu-detail"><strong>Coursework:</strong> OOP, Database, Algorithm, and Data Structure</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Certificates Card -->
+                <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <div class="edu-card">
+                        <div class="edu-card-header">
+                            <div class="edu-card-title"><i class="fas fa-certificate me-2"></i>Certificates</div>
+                        </div>
+                        <div class="edu-card-body">
+                            <div class="cert-entry">
+                                <div class="cert-title-row">
+                                    <h5 class="cert-name">Full-Stack Web Development — MEAN Stack</h5>
+                                    <a href="https://www.linkedin.com/posts/esraa-kaf-a88801249_%D8%A3%D8%AE%D9%8A%D8%B1%D8%A7-national-telecommunication-institute-activity-7330160640856051712-b9b2/" target="_blank" class="cert-link" title="View Certificate">
+                                        <i class="fas fa-external-link-alt"></i>
+                                    </a>
+                                </div>
+                                <p class="cert-meta"><i class="fas fa-building me-1"></i>National Telecommunication Institute (NTI) | Dec 2024 — Jan 2025</p>
+                                <p class="cert-desc">Intensive practical training focused on:</p>
+                                <ul class="cert-topics">
+                                    <li>MongoDB, Express.js, Angular &amp; Node.js</li>
+                                    <li>TypeScript for type-safe development</li>
+                                    <li>RESTful API design &amp; implementation</li>
+                                    <li>Full-stack application architecture</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 4. SKILLS ===================== -->
+    <section id="skills" class="section-padding bg-dark-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">What I Bring To The Table</p>
+                <h2 class="section-title">My Skills</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <!-- Technical Skills -->
+                <div class="col-lg-6 mb-4" data-aos="fade-right" data-aos-duration="800">
+                    <h4 class="skills-category-title"><i class="fas fa-code me-2"></i>Technical Skills</h4>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>HTML / CSS / Bootstrap</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>JavaScript</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>TypeScript</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>Angular</span><span>88%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="88"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>Node.js / Express.js</span><span>90%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="90"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>MongoDB / SQL</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                    <div class="skill-bar-wrap">
+                        <div class="skill-info"><span>OOP</span><span>85%</span></div>
+                        <div class="skill-bar"><div class="skill-progress" data-width="85"></div></div>
+                    </div>
+                </div>
+                <!-- Tools & Languages -->
+                <div class="col-lg-6 mb-4" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <h4 class="skills-category-title"><i class="fas fa-tools me-2"></i>Tools &amp; Technologies</h4>
+                    <div class="skills-tags">
+                        <span class="skill-tag"><i class="fas fa-code skill-tag-icon"></i>VS Code</span>
+                        <span class="skill-tag"><i class="fab fa-git-alt skill-tag-icon"></i>Git</span>
+                        <span class="skill-tag"><i class="fas fa-paper-plane skill-tag-icon"></i>Postman</span>
+                        <span class="skill-tag"><i class="fas fa-database skill-tag-icon"></i>MongoDB Compass</span>
+                        <span class="skill-tag"><i class="fab fa-figma skill-tag-icon"></i>Figma</span>
+                        <span class="skill-tag"><i class="fas fa-robot skill-tag-icon"></i>Robo3T</span>
+                        <span class="skill-tag"><i class="fas fa-terminal skill-tag-icon"></i>Cursor.io</span>
+                        <span class="skill-tag"><i class="fas fa-plug skill-tag-icon"></i>RESTful APIs</span>
+                        <span class="skill-tag"><i class="fas fa-layer-group skill-tag-icon"></i>MEAN Stack</span>
+                    </div>
+
+                    <h4 class="skills-category-title mt-4"><i class="fas fa-language me-2"></i>Languages</h4>
+                    <div class="skills-tags">
+                        <span class="skill-tag"><i class="fas fa-flag skill-tag-icon"></i>Arabic — Native</span>
+                        <span class="skill-tag"><i class="fas fa-globe-americas skill-tag-icon"></i>English — Intermediate</span>
+                    </div>
+
+                    <h4 class="skills-category-title mt-4"><i class="fas fa-brain me-2"></i>Soft Skills</h4>
+                    <div class="skills-tags soft">
+                        <span class="skill-tag"><i class="fas fa-puzzle-piece skill-tag-icon"></i>Problem Solving</span>
+                        <span class="skill-tag"><i class="fas fa-users skill-tag-icon"></i>Team Collaboration</span>
+                        <span class="skill-tag"><i class="fas fa-bolt skill-tag-icon"></i>Fast Learner</span>
+                        <span class="skill-tag"><i class="fas fa-clock skill-tag-icon"></i>Time Management</span>
+                        <span class="skill-tag"><i class="fas fa-search skill-tag-icon"></i>Attention to Detail</span>
+                        <span class="skill-tag"><i class="fas fa-sync-alt skill-tag-icon"></i>Adaptability</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 5. WORK EXPERIENCE ===================== -->
+    <section id="experience" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">My Training &amp; Experience</p>
+                <h2 class="section-title">Work Experience</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="timeline mt-5">
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600">
+                    <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Nov 2025 — May 2026</span>
+                        <h4>Frontend Training — Angular</h4>
+                        <p class="timeline-place"><i class="fas fa-building me-2"></i>Digital Egypt Pioneers Initiative (DEPI) — Online</p>
+                        <div class="car-section">
+                            <div class="car-item">
+                                <span class="car-label challenge"><i class="fas fa-exclamation-circle me-1"></i>Challenge</span>
+                                <p>Building modern, dynamic web applications using Angular for the Digital Egypt Pioneers Initiative.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label action"><i class="fas fa-cogs me-1"></i>Action</span>
+                                <p>Developed responsive websites using Angular framework with Bootstrap, focusing on component-based architecture and dynamic UI.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label result"><i class="fas fa-check-circle me-1"></i>Result</span>
+                                <p>Delivered production-ready, dynamic and responsive web interfaces with clean, maintainable code.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="200">
+                    <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Dec 2024 — Jan 2025</span>
+                        <h4>Full-Stack Training — MEAN Stack</h4>
+                        <p class="timeline-place"><i class="fas fa-building me-2"></i>NTI — Zagazig</p>
+                        <div class="car-section">
+                            <div class="car-item">
+                                <span class="car-label challenge"><i class="fas fa-exclamation-circle me-1"></i>Challenge</span>
+                                <p>Developing complete full-stack web applications requiring both frontend and backend expertise.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label action"><i class="fas fa-cogs me-1"></i>Action</span>
+                                <p>Built web applications using the MEAN stack — MongoDB, Express.js, Angular, and Node.js — with TypeScript for type safety and RESTful API design.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label result"><i class="fas fa-check-circle me-1"></i>Result</span>
+                                <p>Created scalable full-stack applications with efficient database management, dynamic interfaces, and robust APIs.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-up" data-aos-duration="600" data-aos-delay="400">
+                    <div class="timeline-dot"><i class="fas fa-briefcase"></i></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jun 2024 — May 2024</span>
+                        <h4>Backend Training — Node.js</h4>
+                        <p class="timeline-place"><i class="fas fa-building me-2"></i>AFFSQUARE — Zagazig</p>
+                        <div class="car-section">
+                            <div class="car-item">
+                                <span class="car-label challenge"><i class="fas fa-exclamation-circle me-1"></i>Challenge</span>
+                                <p>Learning to build efficient, scalable, and secure backend systems from the ground up.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label action"><i class="fas fa-cogs me-1"></i>Action</span>
+                                <p>Studied and practiced backend development with Node.js, Express.js, and MongoDB, focusing on RESTful API design and server-side architecture.</p>
+                            </div>
+                            <div class="car-item">
+                                <span class="car-label result"><i class="fas fa-check-circle me-1"></i>Result</span>
+                                <p>Gained hands-on experience building scalable backend systems with clean architecture and secure API endpoints.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 6. OFFERED SERVICES ===================== -->
+    <section id="services" class="section-padding bg-dark-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">What I Offer</p>
+                <h2 class="section-title">My Services</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fab fa-angular"></i></div>
+                        <h4>Frontend Development</h4>
+                        <p>Building dynamic, responsive, and high-performance user interfaces using Angular framework and modern frontend technologies.</p>
+                        <ul class="service-list">
+                            <li>Angular Applications</li>
+                            <li>Responsive UI with Bootstrap</li>
+                            <li>TypeScript Development</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="150">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fab fa-node-js"></i></div>
+                        <h4>Backend Development</h4>
+                        <p>Developing efficient, scalable, and secure backend systems with Node.js and Express.js, following RESTful architecture best practices.</p>
+                        <ul class="service-list">
+                            <li>Node.js / Express.js APIs</li>
+                            <li>RESTful API Design</li>
+                            <li>Authentication &amp; Security</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="300">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-layer-group"></i></div>
+                        <h4>Full-Stack Web Apps</h4>
+                        <p>End-to-end web application development using the MEAN stack — from database design to frontend delivery, all in one package.</p>
+                        <ul class="service-list">
+                            <li>MEAN Stack Applications</li>
+                            <li>MongoDB Database Design</li>
+                            <li>Full Project Lifecycle</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="100">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-database"></i></div>
+                        <h4>Database Management</h4>
+                        <p>Designing and managing efficient database schemas with MongoDB and SQL, ensuring data integrity, consistency, and performance.</p>
+                        <ul class="service-list">
+                            <li>MongoDB / SQL Databases</li>
+                            <li>Schema Design &amp; Optimization</li>
+                            <li>Data Modeling</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="250">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-plug"></i></div>
+                        <h4>API Development</h4>
+                        <p>Designing and building well-structured RESTful APIs with clean architecture, proper documentation, and TypeScript type safety.</p>
+                        <ul class="service-list">
+                            <li>RESTful API Architecture</li>
+                            <li>TypeScript APIs</li>
+                            <li>Third-Party Integrations</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="zoom-in" data-aos-duration="600" data-aos-delay="400">
+                    <div class="service-card">
+                        <div class="service-icon"><i class="fas fa-mobile-alt"></i></div>
+                        <h4>Responsive Design</h4>
+                        <p>Ensuring every website looks and works flawlessly on all devices, from desktops to tablets and mobile phones.</p>
+                        <ul class="service-list">
+                            <li>Mobile-First Approach</li>
+                            <li>Bootstrap / CSS3 Layouts</li>
+                            <li>Cross-Browser Compatibility</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 7. PROJECTS ===================== -->
+    <section id="projects" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">My Recent Work</p>
+                <h2 class="section-title">Projects</h2>
+                <div class="title-line"></div>
+            </div>
+            <!-- Filter Buttons -->
+            <div class="project-filters mt-5" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="frontend">Frontend</button>
+                <button class="filter-btn" data-filter="backend">Backend</button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack</button>
+            </div>
+            <div class="row mt-4" id="projectGrid">
+                <!-- Project 1 — Smart Farm -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="backend" data-aos="fade-up" data-aos-duration="600">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                               <img src="./assets/smart farm.png" alt="Smart Farm Project">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/esraa-kaf/smart_farm" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Feb — Jun 2024</span>
+                            <h5>Smart Farm (Graduation Project)</h5>
+                            <p>Backend system for a smart agriculture platform. Designed APIs to manage system data and support smart agriculture workflows with scalable backend architecture.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span><span>Express</span><span>MongoDB</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalSmartFarm"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 2 — Saraha App -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="backend" data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                               <img src="./assets/saraha.png" alt="Saraha App Project">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/esraa-kaf/saraha-app" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Oct 2024</span>
+                            <h5>Saraha App</h5>
+                            <p>Secure and scalable backend for an anonymous messaging application. Developed RESTful APIs for message lifecycle operations with data integrity and clean architecture.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span><span>Express</span><span>MongoDB</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalSaraha"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 3 — E-Commerce -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="backend" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                               <img src="./assets/e-commerce.png" alt="E-Commerce Project">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/esraa-kaf/E-commerce" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Jan — Feb 2025</span>
+                            <h5>E-Commerce Platform</h5>
+                            <p>Scalable e-commerce backend built with Node.js and TypeScript. Implemented robust REST APIs for product catalog, orders, and user management with modular architecture.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span><span>TypeScript</span><span>MongoDB</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalEcommerce"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 4 — Booking Clinic -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="backend" data-aos="fade-up" data-aos-duration="600">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <img src="./assets/booking.png" alt="Booking Clinic Project">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://github.com/esraa-kaf/Booking-clinic" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Sep 2025</span>
+                            <h5>Booking Clinic</h5>
+                            <p>Clinic booking backend system with well-structured RESTful APIs to manage appointments, users, and scheduling workflows. Focused on performance and scalable architecture.</p>
+                            <div class="project-tags">
+                                <span>Node.js</span><span>Express</span><span>REST API</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalBooking"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 5 — Globaly -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="frontend" data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <img src="assets/globaly.png" alt="Globaly Project" class="project-image">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://esraa-kaf.github.io/Globaly/" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/esraa-kaf/Globaly" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026</span>
+                            <h5>Globaly</h5>
+                            <p>Business-oriented website with responsive layouts, organized sections, and reusable styling components. Focused on clean UI and maintainable front-end code.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Responsive</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalGlobaly"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 6 — Erc-build -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="frontend" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                               <img src="./assets/erc-build.png" alt="Erc-build Screenshot" class="project-screenshot ">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://esraa-kaf.github.io/Erc-build/" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/esraa-kaf/Erc-build" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026</span>
+                            <h5>Erc-build</h5>
+                            <p>Responsive static website using semantic HTML and CSS layout techniques. Ensured clean structure and cross-browser compatibility with responsive design principles.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Semantic HTML</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalErc-Build"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 7 — Devfolio -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="frontend" data-aos="fade-up" data-aos-duration="600">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder" >
+                                <img src="./assets/devolio.png" alt="Devfolio Screenshot" class="project-screenshot ">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://esraa-kaf.github.io/Devfolio/" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/esraa-kaf/Devfolio" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026</span>
+                            <h5>Devfolio</h5>
+                            <p>Personal portfolio website utilizing Bootstrap grid system, utility classes, and responsive components. Improved layout consistency and device compatibility.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalDevfolio"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project 8 — Angora -->
+                <div class="col-lg-4 col-md-6 mb-4 project-item" data-category="frontend" data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
+                    <div class="project-card">
+                        <div class="project-img">
+                            <div class="project-img-placeholder">
+                                <img src="./assets/angora.png" alt="Angora Screenshot" class="project-screenshot ">
+                            </div>
+                            <div class="project-overlay">
+                                <a href="https://esraa-kaf.github.io/Angora/" target="_blank" class="project-link"><i class="fas fa-eye"></i></a>
+                                <a href="https://github.com/esraa-kaf/Angora" target="_blank" class="project-link"><i class="fab fa-github"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-date">Jan 2026</span>
+                            <h5>Angora</h5>
+                            <p>Corporate website with responsive design, modular structure, and optimized UI components. Followed best practices for scalable front-end development.</p>
+                            <div class="project-tags">
+                                <span>HTML5</span><span>CSS3</span><span>Bootstrap</span>
+                            </div>
+                            <button class="btn-view-features" data-bs-toggle="modal" data-bs-target="#modalAngora"><i class="fas fa-list-ul me-1"></i>View Features</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 8. ACHIEVEMENTS ===================== -->
+    <section id="achievements" class="section-padding bg-dark-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Recognition &amp; Milestones</p>
+                <h2 class="section-title">Achievements</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <h5>BSc Computer Science</h5>
+                        <p class="achievement-org">Zagazig University — 2024</p>
+                        <p>Successfully earned a Bachelor's degree in Computer Science and Information with specialization in Information Systems.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600" data-aos-delay="150">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fas fa-project-diagram"></i></div>
+                        <h5>Smart Farm Graduation Project</h5>
+                        <p class="achievement-org">Zagazig University — 2024</p>
+                        <p>Contributed to developing a Smart Farm backend system as a graduation project, designing APIs for smart agriculture workflows.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600" data-aos-delay="300">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fas fa-certificate"></i></div>
+                        <h5>DEPI Frontend Training</h5>
+                        <p class="achievement-org">Digital Egypt Pioneers Initiative — 2025</p>
+                        <p>Selected for the prestigious DEPI program, training in Angular framework and modern frontend development techniques.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600" data-aos-delay="100">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fas fa-layer-group"></i></div>
+                        <h5>Full-Stack MEAN Training</h5>
+                        <p class="achievement-org">NTI — 2024/2025</p>
+                        <p>Completed an intensive full-stack training program mastering MongoDB, Express.js, Angular, and Node.js with TypeScript.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600" data-aos-delay="250">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fas fa-server"></i></div>
+                        <h5>Backend Training</h5>
+                        <p class="achievement-org">AFFSQUARE — 2024</p>
+                        <p>Completed backend development training focusing on scalable systems, RESTful APIs, MongoDB, and Express.js frameworks.</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="flip-left" data-aos-duration="600" data-aos-delay="400">
+                    <div class="achievement-card">
+                        <div class="achievement-icon"><i class="fab fa-github"></i></div>
+                        <h5>8+ Open Source Projects</h5>
+                        <p class="achievement-org">GitHub</p>
+                        <p>Built and published 8+ projects on GitHub covering full-stack web apps, e-commerce platforms, healthcare systems, and more.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 9. TESTIMONIALS ===================== -->
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">What People Say</p>
+                <h2 class="section-title">Testimonials</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <!-- Card 1 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="600">
+                    <div class="testimonial-card-v2">
+                        <div class="testimonial-card-top">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-badge"><i class="fas fa-bolt me-1"></i>Clean Code</span>
+                        </div>
+                        <p class="testimonial-quote">"Esraa demonstrated exceptional skills during her full-stack training. Her ability to grasp complex backend concepts and implement clean, well-structured APIs was impressive. A truly dedicated developer."</p>
+                        <div class="testimonial-author-v2">
+                            <div class="author-initials">TS</div>
+                            <div class="author-info">
+                                <h6>Training Supervisor</h6>
+                                <span>NTI Full-Stack Program</span>
+                            </div>
+                            <a href="#" class="author-linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="600" data-aos-delay="150">
+                    <div class="testimonial-card-v2">
+                        <div class="testimonial-card-top">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-badge badge-green"><i class="fas fa-check-circle me-1"></i>Reliable APIs</span>
+                        </div>
+                        <p class="testimonial-quote">"Working with Esraa on the Smart Farm graduation project was a great experience. She showed strong problem-solving skills and delivered reliable backend APIs that powered our agricultural platform effectively."</p>
+                        <div class="testimonial-author-v2">
+                            <div class="author-initials">TL</div>
+                            <div class="author-info">
+                                <h6>Project Team Lead</h6>
+                                <span>Smart Farm — Zagazig University</span>
+                            </div>
+                            <a href="#" class="author-linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-duration="600" data-aos-delay="300">
+                    <div class="testimonial-card-v2">
+                        <div class="testimonial-card-top">
+                            <div class="testimonial-stars">
+                                <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                            </div>
+                            <span class="testimonial-badge badge-pink"><i class="fas fa-code me-1"></i>Clean Arch</span>
+                        </div>
+                        <p class="testimonial-quote">"Esraa's dedication to learning and her quick grasp of Angular and frontend technologies made her stand out in the DEPI program. She consistently delivered clean, responsive, and well-structured code."</p>
+                        <div class="testimonial-author-v2">
+                            <div class="author-initials">PI</div>
+                            <div class="author-info">
+                                <h6>Program Instructor</h6>
+                                <span>DEPI — Digital Egypt Pioneers</span>
+                            </div>
+                            <a href="#" class="author-linkedin"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== 10. CONTACT / CTA ===================== -->
+    <section id="contact" class="section-padding bg-dark-alt">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <p class="section-subtitle">Let's Work Together</p>
+                <h2 class="section-title">Get In Touch</h2>
+                <div class="title-line"></div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-lg-5 mb-4" data-aos="fade-right" data-aos-duration="800">
+                    <div class="contact-info-wrap">
+                        <h4>Let's discuss your project</h4>
+                        <p>Have a project in mind or looking for a skilled developer? Feel free to reach out. I'm always open to new opportunities and collaborations.</p>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                            <div>
+                                <h6>Email</h6>
+                                <a href="mailto:esraakaf3@gmail.com">esraakaf3@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                            <div>
+                                <h6>Phone</h6>
+                                <a href="tel:01024033970">010 2403 3970</a>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div>
+                                <h6>Location</h6>
+                                <span>Cairo, Egypt</span>
+                            </div>
+                        </div>
+                        <div class="contact-socials">
+                            <a href="https://github.com/esraa-kaf" target="_blank"><i class="fab fa-github"></i></a>
+                            <a href="https://www.linkedin.com/in/esraa-kaf-a88801249" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="mailto:esraakaf3@gmail.com"><i class="fas fa-envelope"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7" data-aos="fade-left" data-aos-duration="800" data-aos-delay="200">
+                    <form class="contact-form" id="contactForm">
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating-custom">
+                                    <input type="text" id="name" required>
+                                    <label for="name">Your Name</label>
+                                    <span class="focus-border"></span>
+                                </div>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <div class="form-floating-custom">
+                                    <input type="email" id="email" required>
+                                    <label for="email">Your Email</label>
+                                    <span class="focus-border"></span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="form-floating-custom">
+                                <input type="text" id="subject" required>
+                                <label for="subject">Subject</label>
+                                <span class="focus-border"></span>
+                            </div>
+                        </div>
+                        <div class="mb-3">
+                            <div class="form-floating-custom">
+                                <textarea id="message" rows="5" required></textarea>
+                                <label for="message">Your Message</label>
+                                <span class="focus-border"></span>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn btn-primary-custom btn-lg w-100">
+                            <span class="btn-text">Send Message</span>
+                            <span class="btn-loading d-none"><i class="fas fa-spinner fa-spin me-2"></i>Sending...</span>
+                            <i class="fas fa-paper-plane ms-2"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer-section">
+        <div class="container">
+            <div class="row align-items-center footer-main">
+                <div class="col-lg-4 mb-4 mb-lg-0" data-aos="fade-right">
+                    <h3 class="footer-heading">DON'T BE SHY !</h3>
+                    <p class="footer-text">Feel free to get in touch with me. I am always open to discussing new projects, creative ideas or opportunities to be part of your visions.</p>
+                </div>
+                <div class="col-lg-4 text-center mb-4 mb-lg-0" data-aos="fade-up">
+                    <a href="#home" class="footer-logo">E<span class="brand-dot">.</span>K</a>
+                    <div class="footer-socials-center">
+                        <a href="https://github.com/esraa-kaf" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/esraa-kaf-a88801249" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:esraakaf3@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 text-lg-end" data-aos="fade-left">
+                    <h3 class="footer-heading">Who am I ?</h3>
+                    <p class="footer-text">I'm a <strong>Full-Stack Developer</strong> &amp; <strong>MEAN Stack Enthusiast</strong>, passionate and dedicated to my work. I have acquired the skills and knowledge necessary to design and develop user-friendly, scalable web applications that make your project a success.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="mb-0">&copy; 2026 Esraa Kaf. Portfolio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== PROJECT MODALS ===================== -->
+    <!-- Smart Farm Modal -->
+    <div class="modal fade" id="modalSmartFarm" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Smart Farm</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Graduation Project</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Feb 2024 — Jun 2024</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Backend system for a smart agriculture platform. Designed APIs to manage system data and support smart agriculture workflows with scalable backend architecture.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Design scalable APIs for complex agriculture data flows</li>
+                            <li>Handle real-time sensor data integration</li>
+                            <li>Ensure system reliability for continuous farm operations</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Built RESTful APIs with Node.js and Express</li>
+                            <li>Implemented MongoDB for flexible data storage</li>
+                            <li>Designed modular architecture for easy scalability</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Scalable backend architecture ready for production</li>
+                            <li>Efficient data management for smart agriculture</li>
+                            <li>Robust and well-documented API endpoints</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">Node.js</span>
+                            <span class="modal-tech-tag">Express</span>
+                            <span class="modal-tech-tag">MongoDB</span>
+                            <span class="modal-tech-tag">REST API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Saraha App Modal -->
+    <div class="modal fade" id="modalSaraha" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Saraha App</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Personal Project</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Oct 2024</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Secure and scalable backend for an anonymous messaging application. Developed RESTful APIs for message lifecycle operations with data integrity and clean architecture.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Ensure complete message anonymity and user privacy</li>
+                            <li>Handle full message lifecycle (create, read, delete)</li>
+                            <li>Maintain data integrity across operations</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Developed secure RESTful APIs for all message operations</li>
+                            <li>Implemented clean code architecture with separation of concerns</li>
+                            <li>Built secure data handling and validation layers</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Fully functional anonymous messaging system</li>
+                            <li>Clean and maintainable codebase</li>
+                            <li>Reliable and secure API endpoints</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">Node.js</span>
+                            <span class="modal-tech-tag">Express</span>
+                            <span class="modal-tech-tag">MongoDB</span>
+                            <span class="modal-tech-tag">REST API</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- E-Commerce Modal -->
+    <div class="modal fade" id="modalEcommerce" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">E-Commerce Platform</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Training Project</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Jan 2025 — Feb 2025</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Scalable e-commerce backend built with Node.js and TypeScript. Implemented robust REST APIs for product catalog, orders, and user management with modular architecture.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Build a comprehensive product management system</li>
+                            <li>Implement secure user authentication and authorization</li>
+                            <li>Handle complex order processing workflows</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Developed modular TypeScript architecture for maintainability</li>
+                            <li>Built RESTful APIs for all CRUD operations</li>
+                            <li>Implemented JWT authentication and role-based access</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Complete e-commerce backend system</li>
+                            <li>Modular and type-safe codebase</li>
+                            <li>Secure user management with role-based access</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">Node.js</span>
+                            <span class="modal-tech-tag">TypeScript</span>
+                            <span class="modal-tech-tag">MongoDB</span>
+                            <span class="modal-tech-tag">Express</span>
+                            <span class="modal-tech-tag">JWT Auth</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Booking Clinic Modal -->
+    <div class="modal fade" id="modalBooking" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Booking Clinic</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Personal Project</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Sep 2025</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Clinic booking backend system with well-structured RESTful APIs to manage appointments, users, and scheduling workflows. Focused on performance and scalable architecture.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Design an efficient appointment scheduling system</li>
+                            <li>Handle user and doctor management workflows</li>
+                            <li>Optimize API performance for real-time booking</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Built RESTful APIs for all booking operations</li>
+                            <li>Implemented time slot management and validation</li>
+                            <li>Designed scalable architecture with clean separation</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Efficient appointment scheduling system</li>
+                            <li>Optimized API response times</li>
+                            <li>Scalable booking platform architecture</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">Node.js</span>
+                            <span class="modal-tech-tag">Express</span>
+                            <span class="modal-tech-tag">REST API</span>
+                            <span class="modal-tech-tag">MongoDB</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Globaly Modal -->
+    <div class="modal fade" id="modalGlobaly" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Globaly Website</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Business Website</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Business-oriented website with responsive layouts, organized sections, and reusable styling components. Focused on clean UI and maintainable front-end code.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Create professional responsive business layouts</li>
+                            <li>Maintain clean and reusable front-end code</li>
+                            <li>Ensure cross-device and cross-browser compatibility</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Implemented responsive CSS with flexible layouts</li>
+                            <li>Built reusable styling components for consistency</li>
+                            <li>Organized page sections with clean structure</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Clean and maintainable front-end codebase</li>
+                            <li>Fully responsive across all devices</li>
+                            <li>Professional business web presence</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">HTML5</span>
+                            <span class="modal-tech-tag">CSS3</span>
+                            <span class="modal-tech-tag">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Ice Cream Modal -->
+    <div class="modal fade" id="modalErc-Build" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Ice Cream Project</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Static Website</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Responsive static website using semantic HTML and CSS layout techniques. Ensured clean structure and cross-browser compatibility with responsive design principles.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Build a clean semantic HTML structure</li>
+                            <li>Achieve cross-browser compatibility</li>
+                            <li>Implement fully responsive design without frameworks</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Used semantic HTML5 elements for clean structure</li>
+                            <li>Applied modern CSS layout techniques (Flexbox, Grid)</li>
+                            <li>Tested across major browsers for compatibility</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Clean and valid HTML markup</li>
+                            <li>Cross-browser compatibility achieved</li>
+                            <li>Fully responsive on all screen sizes</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">HTML5</span>
+                            <span class="modal-tech-tag">CSS3</span>
+                            <span class="modal-tech-tag">Semantic HTML</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Devfolio Modal -->
+    <div class="modal fade" id="modalDevfolio" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">DevFolio Engine</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Personal Branding Platform</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Built a modern interactive portfolio platform emphasizing smooth animations and enhanced user engagement utilizing Bootstrap grid system and responsive components.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Maintain visual attractiveness without sacrificing speed</li>
+                            <li>Avoid heavy animation performance issues</li>
+                            <li>Deliver consistent experience across devices</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Implemented optimized CSS animations</li>
+                            <li>Used Bootstrap grid for structured layout composition</li>
+                            <li>Focused on UI flow and interaction feedback</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Enhanced engagement and visual impact</li>
+                            <li>Cross-device UI consistency</li>
+                            <li>Improved interaction smoothness</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">HTML5</span>
+                            <span class="modal-tech-tag">CSS3</span>
+                            <span class="modal-tech-tag">Bootstrap</span>
+                            <span class="modal-tech-tag">UI Animation</span>
+                            <span class="modal-tech-tag">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Angora Modal -->
+    <div class="modal fade" id="modalAngora" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content project-modal-content">
+                <button type="button" class="btn-close project-modal-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                <div class="modal-body project-modal-body">
+                    <h3 class="project-modal-name">Angora Website</h3>
+                    <div class="project-modal-meta">
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">CLIENT</span>
+                            <span class="meta-value">Corporate Website</span>
+                        </div>
+                        <div class="project-modal-meta-item">
+                            <span class="meta-label">DURATION</span>
+                            <span class="meta-value">Jan 2026</span>
+                        </div>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-bullseye"></i>Project Overview</h5>
+                        <p>Corporate website with responsive design, modular structure, and optimized UI components. Followed best practices for scalable front-end development.</p>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title challenge-title"><i class="fas fa-exclamation-circle"></i>The Challenge</h5>
+                        <ul class="project-modal-list">
+                            <li>Create a professional corporate design system</li>
+                            <li>Build modular and scalable front-end structure</li>
+                            <li>Optimize UI component performance</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title solution-title"><i class="fas fa-lightbulb"></i>The Solution</h5>
+                        <ul class="project-modal-list">
+                            <li>Designed corporate UI with consistent branding</li>
+                            <li>Implemented modular code structure with Bootstrap</li>
+                            <li>Optimized UI components for fast rendering</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title result-title"><i class="fas fa-trophy"></i>Key Results</h5>
+                        <ul class="project-modal-list">
+                            <li>Professional corporate web presence</li>
+                            <li>Scalable modular architecture</li>
+                            <li>Optimized user experience across devices</li>
+                        </ul>
+                    </div>
+                    <div class="project-modal-section">
+                        <h5 class="project-modal-section-title"><i class="fas fa-wrench"></i>Tech Stack</h5>
+                        <div class="project-modal-tags">
+                            <span class="modal-tech-tag">HTML5</span>
+                            <span class="modal-tech-tag">CSS3</span>
+                            <span class="modal-tech-tag">Bootstrap</span>
+                            <span class="modal-tech-tag">Responsive Design</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top -->
+    <button id="backToTop" class="back-to-top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
